@@ -30,6 +30,7 @@
   <artifact enabled="true" name="ru.runa.wfe.extension.handler.RhinoJSActionHandler" label="Execute JavaScript (rhino)"/>
   <artifact enabled="true" name="ru.runa.wfe.extension.handler.SQLActionHandler" label="Execute SQL"/>
   <artifact enabled="true" name="ru.runa.wf.logic.bot.DatabaseTaskHandler" label="Execute SQL"/>
+  <artifact enabled="true" name="ru.runa.wf.logic.bot.AdminScriptTaskHandler" label="Execute admin script"/>
   <artifact enabled="true" name="ru.runa.wfe.extension.handler.var.FormulaActionHandler" label="Execute formula"/>
   <artifact enabled="true" name="ru.runa.wfe.extension.handler.user.ConvertGroupsToUsersHandler" label="Expand groups (convert to users)"/>
   <artifact enabled="true" name="ru.runa.wfe.extension.handler.user.GetExecutorByRelationHandler" label="Get executor by relation"/>

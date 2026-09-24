@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://runa.ru/xml"
+           xmlns="http://runa.ru/xml"
+           elementFormDefault="qualified">
+    <xs:simpleType name="nonBlankString">
+        <xs:restriction base="xs:string">
+            <xs:pattern value=".*\S.*"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="nonBlankText">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[\s\S]*\S[\s\S]*"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:element name="config">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:choice>
+                    <xs:element name="script" type="xs:string"/>
+                    <xs:element name="scriptName" type="nonBlankString"/>
+                </xs:choice>
+                <!-- Additional resources -->
+                <xs:element name="resources" minOccurs="0">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="resource" minOccurs="0" maxOccurs="unbounded">
+                                <xs:complexType mixed="true">
+                                    <xs:attribute name="name" type="nonBlankString" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
