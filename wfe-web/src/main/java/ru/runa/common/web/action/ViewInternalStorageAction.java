@@ -103,8 +103,11 @@ public class ViewInternalStorageAction extends ActionBase {
     }
 
     private Object cellValue(Cell cell) {
+        if (cell == null) {
+            return "";
+        }
         Object value;
-        switch (cell.getCellTypeEnum()) {
+        switch (cell.getCellType()) {
             case STRING:
                 value = cell.getRichStringCellValue().getString();
                 break;
