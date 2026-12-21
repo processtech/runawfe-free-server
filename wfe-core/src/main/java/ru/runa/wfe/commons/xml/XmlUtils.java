@@ -84,6 +84,7 @@ public class XmlUtils {
             SAXReader reader;
             if (xsdValidation) {
                 SAXParserFactory factory = SAXParserFactory.newInstance();
+                factory.setNamespaceAware(true);
                 if (xsdResourceName != null) {
                     InputStream xsdInputStream = ClassLoaderUtil.getAsStreamNotNull(xsdResourceName, XmlUtils.class);
                     SchemaFactory schemaFactory = SchemaFactory.newInstance("http://www.w3.org/2001/XMLSchema");
