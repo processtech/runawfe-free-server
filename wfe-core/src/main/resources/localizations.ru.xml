@@ -14,6 +14,7 @@
   <artifact enabled="true" name="ru.runa.wfe.extension.handler.var.UserTypeListAggregateFunctionActionHandler" label="Агрегатная функция над списком атрибутов пользовательских переменных"/>
   <artifact enabled="true" name="ru.runa.wfe.service.handler.BotInvokerActionHandler" label="Вызвать бот станцию"/>
   <artifact enabled="true" name="ru.runa.wf.logic.bot.WebServiceTaskHandler" label="Вызвать внешнюю веб службу"/>
+  <artifact enabled="true" name="ru.runa.wf.logic.bot.AdminScriptTaskHandler" label="Выполнить административный скрипт"/>
   <artifact enabled="true" name="ru.runa.wfe.extension.handler.SQLActionHandler" label="Выполнить запросы SQL"/>
   <artifact enabled="true" name="ru.runa.wf.logic.bot.DatabaseTaskHandler" label="Выполнить запросы SQL"/>
   <artifact enabled="false" name="ru.runa.wfe.extension.decision.BSFDecisionHandler" label="Выполнить код BeanShell"/>
